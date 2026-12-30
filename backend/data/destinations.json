@@ -1,0 +1,190 @@
+[
+  {
+    "id": "sigiriya",
+    "name": "Sigiriya",
+    "district": "Matale",
+    "categories": [
+      "history",
+      "culture",
+      "hiking"
+    ],
+    "budget": "high",
+    "best_time": "Year-round; drier January to April",
+    "description": "Rock fortress with frescoes and summit palace ruins."
+  },
+  {
+    "id": "tooth-temple",
+    "name": "Temple of the Tooth",
+    "district": "Kandy",
+    "categories": [
+      "culture",
+      "history"
+    ],
+    "budget": "low",
+    "best_time": "Year-round; drier January to April",
+    "description": "Revered Buddhist temple beside Kandy Lake."
+  },
+  {
+    "id": "peradeniya",
+    "name": "Peradeniya Botanic Gardens",
+    "district": "Kandy",
+    "categories": [
+      "nature"
+    ],
+    "budget": "low",
+    "best_time": "Year-round; drier January to April",
+    "description": "Large gardens with orchids and palm avenues."
+  },
+  {
+    "id": "udawattakele",
+    "name": "Udawattakele Forest",
+    "district": "Kandy",
+    "categories": [
+      "nature",
+      "hiking"
+    ],
+    "budget": "low",
+    "best_time": "Year-round; drier January to April",
+    "description": "Shady forest trails above Kandy city."
+  },
+  {
+    "id": "knuckles",
+    "name": "Knuckles Range",
+    "district": "Matale",
+    "categories": [
+      "hiking",
+      "nature"
+    ],
+    "budget": "medium",
+    "best_time": "Year-round; drier January to April",
+    "description": "Misty peaks near Kandy; hire a local guide."
+  },
+  {
+    "id": "ella-rock",
+    "name": "Ella Rock",
+    "district": "Badulla",
+    "categories": [
+      "hiking",
+      "nature"
+    ],
+    "budget": "low",
+    "best_time": "Year-round; drier January to April",
+    "description": "Half-day hike with views over Ella Gap."
+  },
+  {
+    "id": "little-adams-peak",
+    "name": "Little Adam's Peak",
+    "district": "Badulla",
+    "categories": [
+      "hiking"
+    ],
+    "budget": "low",
+    "best_time": "Year-round; drier January to April",
+    "description": "Easy walk through tea country near Ella."
+  },
+  {
+    "id": "adams-peak",
+    "name": "Adam's Peak",
+    "district": "Ratnapura",
+    "categories": [
+      "hiking",
+      "culture"
+    ],
+    "budget": "low",
+    "best_time": "December to May",
+    "description": "Steep pilgrimage climb, popular for sunrise."
+  },
+  {
+    "id": "horton-plains",
+    "name": "Horton Plains",
+    "district": "Nuwara Eliya",
+    "categories": [
+      "hiking",
+      "nature"
+    ],
+    "budget": "medium",
+    "best_time": "January to March",
+    "description": "Highland loop trail to World's End cliff."
+  },
+  {
+    "id": "mirissa",
+    "name": "Mirissa",
+    "district": "Matara",
+    "categories": [
+      "beach"
+    ],
+    "budget": "medium",
+    "best_time": "December to April",
+    "description": "Palm-lined bay known for whale watching."
+  },
+  {
+    "id": "unawatuna",
+    "name": "Unawatuna",
+    "district": "Galle",
+    "categories": [
+      "beach"
+    ],
+    "budget": "low",
+    "best_time": "December to April",
+    "description": "Sheltered swimming beach close to Galle."
+  },
+  {
+    "id": "arugam-bay",
+    "name": "Arugam Bay",
+    "district": "Ampara",
+    "categories": [
+      "beach",
+      "surfing"
+    ],
+    "budget": "low",
+    "best_time": "May to September",
+    "description": "Relaxed east-coast surf town."
+  },
+  {
+    "id": "nilaveli",
+    "name": "Nilaveli",
+    "district": "Trincomalee",
+    "categories": [
+      "beach"
+    ],
+    "budget": "medium",
+    "best_time": "May to September",
+    "description": "White sand, with boat trips to Pigeon Island."
+  },
+  {
+    "id": "galle-fort",
+    "name": "Galle Fort",
+    "district": "Galle",
+    "categories": [
+      "history",
+      "culture"
+    ],
+    "budget": "low",
+    "best_time": "December to April",
+    "description": "Walled colonial-era town with ramparts by the sea."
+  },
+  {
+    "id": "anuradhapura",
+    "name": "Anuradhapura",
+    "district": "Anuradhapura",
+    "categories": [
+      "history",
+      "culture"
+    ],
+    "budget": "medium",
+    "best_time": "Year-round; drier January to April",
+    "description": "Ancient capital with vast stupas and monasteries."
+  },
+  {
+    "id": "yala",
+    "name": "Yala National Park",
+    "district": "Hambantota",
+    "categories": [
+      "wildlife",
+      "nature"
+    ],
+    "budget": "high",
+    "best_time": "February to July",
+    "description": "Jeep safaris for leopards and elephants."
+  }
+]
